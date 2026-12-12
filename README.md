@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg">
-    <img alt="Grok Trading — Open-Source Autonomous Quant Arsenal" src="assets/banner-dark.jpg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+    <img alt="Grok Trading — Open-Source Autonomous Quant Arsenal" src="assets/banner-dark.png" width="100%">
   </picture>
 </p>
 
@@ -14,13 +14,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iiiichigo0/grok-trading/stargazers"><img src="https://img.shields.io/github/stars/iiiichigo0/grok-trading?style=flat-square&color=10B981&label=Stars" alt="GitHub Stars"></a>
-  <img src="https://img.shields.io/badge/Trading_Bots-6_Runnable-111827?style=flat-square" alt="6 Trading Bots">
-  <img src="https://img.shields.io/badge/Strategies-24_Playbooks-111827?style=flat-square" alt="24 Strategies">
-  <img src="https://img.shields.io/badge/Backtests-8_Strict_Lag--1-111827?style=flat-square" alt="8 Backtests">
-  <img src="https://img.shields.io/badge/Risk_Gate-19_Hard_Rules-DC2626?style=flat-square" alt="19 Risk Rules">
-  <img src="https://img.shields.io/badge/Prompts-50_%2B_Hedge_Fund-111827?style=flat-square" alt="50 Prompts">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-059669?style=flat-square" alt="MIT License"></a>
+  <a href="https://github.com/iiiichigo0/grok-trading/stargazers"><img src="https://img.shields.io/github/stars/iiiichigo0/grok-trading?style=flat-square&color=09090B&labelColor=F97316&label=Stars" alt="GitHub Stars"></a>
+  <img src="https://img.shields.io/badge/Grok-4.7_%2B_4.20_Multi--Agent-09090B?style=flat-square&labelColor=27272A" alt="Grok 4.7 + 4.20 Multi-Agent">
+  <img src="https://img.shields.io/badge/Trading_Bots-6_Runnable-09090B?style=flat-square&labelColor=27272A" alt="6 Trading Bots">
+  <img src="https://img.shields.io/badge/Strategies-24_Playbooks-09090B?style=flat-square&labelColor=27272A" alt="24 Strategies">
+  <img src="https://img.shields.io/badge/Backtests-8_Strict_Lag--1-09090B?style=flat-square&labelColor=27272A" alt="8 Backtests">
+  <img src="https://img.shields.io/badge/Risk_Gate-19_Hard_Rules-EA580C?style=flat-square&labelColor=09090B" alt="19 Risk Rules">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-09090B?style=flat-square&labelColor=27272A" alt="MIT License"></a>
 </p>
 
 <p align="center">
