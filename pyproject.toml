@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-trading"
+version = "1.0.0"
+description = "Autonomous trading bots, real-time X firehose alpha engines, and multi-agent quant systems powered by Grok 4.7 and Grok 4.20 Multi-Agent."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+xai = ["xai-sdk>=1.0.0", "openai>=1.50.0"]
+exchanges = ["ccxt>=4.4.0", "alpaca-py>=0.30.0"]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "bots*", "backtests*"]

@@ -1,0 +1,49 @@
+{
+  "description": "Curated high-signal X handle watchlists for Grok native x_search(allowed_x_handles=...). Customize before live deployment; xAI recommends <=10 handles per x_search tool call for tight precision and low tool cost.",
+  "macro_breaking": [
+    "DeItaone",
+    "FirstSquawk",
+    "WatcherGuru",
+    "zerohedge",
+    "NickTimiraos",
+    "KobeissiLetter",
+    "unusual_whales",
+    "LiveSquawk"
+  ],
+  "onchain_whales": [
+    "lookonchain",
+    "whale_alert",
+    "ArkhamIntel",
+    "spotonchain",
+    "EmberCN",
+    "nansen_ai",
+    "glassnode",
+    "CryptoQuant_com"
+  ],
+  "crypto_derivatives": [
+    "coinglass_com",
+    "laevitas1",
+    "VeloData",
+    "HsakaTrades",
+    "CL207",
+    "Ansem",
+    "DaanCrypto",
+    "Skew_markets"
+  ],
+  "prediction_markets": [
+    "Polymarket",
+    "PolymarketTrade",
+    "Kalshi",
+    "NateSilver538",
+    "Domahhhh",
+    "DeItaone"
+  ],
+  "equities_options": [
+    "unusual_whales",
+    "DeItaone",
+    "OptionsHawk",
+    "SpotGamma",
+    "SqueezeMetrics",
+    "KobeissiLetter"
+  ]
+}

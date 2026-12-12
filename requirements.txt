@@ -1,0 +1,18 @@
+# ==============================================================================
+# Core bots, backtesting engine, and xAI /v1/responses HTTPS client use ZERO
+# external packages (pure Python 3.10+ stdlib) and run out of the box!
+#
+# Install optional packages below ONLY if you want native streaming `xai-sdk`,
+# OpenAI SDK bindings, or live exchange execution adapters:
+# ==============================================================================
+
+# Optional xAI / OpenAI clients
+xai-sdk>=1.0.0
+openai>=1.50.0
+python-dotenv>=1.0.0
+
+# Optional live broker / exchange adapters (only after 30+ days paper trading)
+# ccxt>=4.4.0
+# alpaca-py>=0.30.0
+# hyperliquid-python-sdk>=0.8.0
+# py-clob-client>=0.18.0
