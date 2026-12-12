@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iiiichigo0/grok-trading/stargazers"><img src="https://img.shields.io/github/stars/iiiichigo0/grok-trading?style=flat-square&color=09090B&labelColor=F97316&label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/iiiichigo0/awesome-grok-trading/stargazers"><img src="https://img.shields.io/github/stars/iiiichigo0/awesome-grok-trading?style=flat-square&color=09090B&labelColor=F97316&label=Stars" alt="GitHub Stars"></a>
   <img src="https://img.shields.io/badge/Grok-4.7_%2B_4.20_Multi--Agent-09090B?style=flat-square&labelColor=27272A" alt="Grok 4.7 + 4.20 Multi-Agent">
   <img src="https://img.shields.io/badge/Trading_Bots-6_Runnable-09090B?style=flat-square&labelColor=27272A" alt="6 Trading Bots">
   <img src="https://img.shields.io/badge/Strategies-24_Playbooks-09090B?style=flat-square&labelColor=27272A" alt="24 Strategies">
@@ -58,15 +58,15 @@ Other AI trading repos bolt LLMs onto static price charts and blind news scraper
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/iiiichigo0/grok-trading.git
-cd grok-trading
+git clone https://github.com/iiiichigo0/awesome-grok-trading.git
+cd awesome-grok-trading
 ./install.sh
 ```
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/iiiichigo0/grok-trading.git
-cd grok-trading
+git clone https://github.com/iiiichigo0/awesome-grok-trading.git
+cd awesome-grok-trading
 .\install.ps1
 ```
 
@@ -209,7 +209,7 @@ python -m unittest discover -s tests -v
 
 PRs are welcome for new exchange adapters (Hyperliquid, Binance, Bybit, Alpaca, Polymarket CLOB), new strict `lag=1` backtests, and curated X watchlists — see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-> ⭐ **Star `iiiichigo0/grok-trading`** to bookmark new Grok bots, strategies, and xAI API upgrades as they drop.
+> ⭐ **Star `iiiichigo0/awesome-grok-trading`** to bookmark new Grok bots, strategies, and xAI API upgrades as they drop.
 
 ---
 
